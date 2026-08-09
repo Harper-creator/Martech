@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forest Coral UI System"
+  short_description: "Apply a refined forest-coral editorial interface."
+  default_prompt: "Apply the forest-coral visual system to this interface."

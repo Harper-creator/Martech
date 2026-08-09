@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge OS Dashboard Adapter"
+  short_description: "Adapt local-first Obsidian knowledge dashboards."
+  default_prompt: "Adapt this Obsidian dashboard for my Vault without exposing private content."
