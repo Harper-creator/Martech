@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Solution Workflow Validator"
+  short_description: "Validate AI solution workflows before product expansion."
+  default_prompt: "Evaluate this AI solution workflow against a fair baseline and identify whether it creates real workplace value."

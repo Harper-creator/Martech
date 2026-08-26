@@ -6,6 +6,7 @@ const path = require("node:path");
 const root = path.resolve(__dirname, "..");
 const skillNames = [
   "adapting-knowledge-os-dashboard",
+  "ai-solution-decision-kernel-validation",
   "designing-forest-coral-ui",
 ];
 const forbidden = [
@@ -52,4 +53,14 @@ test("visual Skill preserves the forest-coral roles in expanded content", () => 
   assert.match(text, /展开|expanded/i);
   assert.match(text, /字体|typography/i);
   assert.match(text, /对比度|contrast/i);
+});
+
+test("AI solution validation Skill preserves product-value and staged-evaluation gates", () => {
+  const text = readSkill("ai-solution-decision-kernel-validation");
+  for (const term of ["baseline", "Smoke", "Development", "Holdout", "business contract", "final content"]) {
+    assert.match(text, new RegExp(term, "i"));
+  }
+  assert.match(text, /Stop if the next call cannot change a product decision/i);
+  assert.match(text, /Schema echo/i);
+  assert.match(text, /publishing the change remains an explicit release decision/i);
 });
